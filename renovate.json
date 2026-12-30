@@ -1,6 +1,17 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended"],
+  "extends": [
+    "config:recommended"
+  ],
   "forkProcessing": "enabled",
-  "automerge": false
+  "automerge": true,
+  "timezone": "Europe/London",
+  "automergeType": "pr",
+  "automergeStrategy": "squash",
+  "platformAutomerge": false,
+  "automergeSchedule": [
+    "* 19-23 * * *"
+  ],
+  "rebaseWhen": "behind-base-branch",
+  "ignoreTests": false
 }
